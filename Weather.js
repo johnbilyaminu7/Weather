@@ -1,7 +1,7 @@
 const weather = document.querySelector(".weather");
 const cityinput = document.querySelector(".cityinput");
 const card = document.querySelector(".card");
-const apikey = "b7c17762ad14592f41642d55918e9e62";
+
 
 weather.addEventListener("submit", async event => {
     event.preventDefault();
